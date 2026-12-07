@@ -1,0 +1,15 @@
+# Using MPI
+Message-Passing Interface (MPI)
+
+## Basic
+1. Hello World ([C](./C/01-hello_world.c), [Fortran](./Fortran/01-hello_world.f90), [Python](./Python/01-hello_world.py))
+
+## References
+- https://www.mpi-forum.org/
+- https://www.mpich.org/static/docs/latest/
+- https://wgropp.cs.illinois.edu/usingmpiweb/
+- https://rookiehpc.org/
+- https://mpi4py.readthedocs.io/
+- https://github.com/EPCCed/archer2-MPI-2020-05-14/
+- https://indico3-jsc.fz-juelich.de/event/308/
+- https://www.youtube.com/playlist?list=PLxVedhmuwLq2Ie88ODuZufCGorawPO1AP
