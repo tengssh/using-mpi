@@ -1,11 +1,11 @@
 .PHONY: clean
-CC ?= mpif90
+FC ?= mpif90
 MPIRUN ?= mpirun
 FLAG ?= -g -O3
 NUM_PROCESS ?= 4
 
 %.exe: %.f90
-	$(CC) $(FLAG) -o $@ $< 
+	$(FC) $(FLAG) -o $@ $< 
 	$(MPIRUN) -np $(NUM_PROCESS) $@
 
 clean:
