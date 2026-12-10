@@ -1,7 +1,7 @@
 program p2p_sync
     use mpi
     implicit none
-    integer :: rank, size, ierror, tag
+    integer :: rank, size, ierror
     integer, dimension(3) :: x_send0, x_recv1
     integer :: x_send2, x_recv3
     integer, dimension(MPI_STATUS_SIZE) :: status
