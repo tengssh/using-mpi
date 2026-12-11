@@ -5,6 +5,7 @@ Message-Passing Interface (MPI)
 1. Hello World ([C](./C/01-hello_world.c), [Fortran](./Fortran/01-hello_world.f90), [Python](./Python/01-hello_world.py))
 2. Point-to-Point Communication: Synchronous Send/Receive ([C](./C/02-p2p_sync.c), [Fortran](./Fortran/02-p2p_sync.f90), [Python](./Python/02-p2p_sync.py))
 3. Point-to-Point Communication: Asynchronous Send ([C](./C/03-p2p_async.c), [Fortran](./Fortran/03-p2p_async.f90), [Python](./Python/03-p2p_async.py))
+4. Point-to-Point Communication: Standard Send/Probe/Recv ([C](./C/04-p2p_std.c), [Fortran](./Fortran/04-p2p_std.f90), [Python](./Python/04-p2p_std.py))
 
 ## References
 - https://www.mpi-forum.org/
