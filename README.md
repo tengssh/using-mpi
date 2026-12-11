@@ -8,11 +8,13 @@ Message-Passing Interface (MPI)
 4. Point-to-Point Communication: Standard Send/Probe/Recv ([C](./C/04-p2p_std.c), [Fortran](./Fortran/04-p2p_std.f90), [Python](./Python/04-p2p_std.py))
 
 ## References
-- https://www.mpi-forum.org/
-- https://www.mpich.org/static/docs/latest/
-- https://wgropp.cs.illinois.edu/usingmpiweb/
-- https://rookiehpc.org/
-- https://mpi4py.readthedocs.io/
-- https://github.com/EPCCed/archer2-MPI-2020-05-14/
-- https://indico3-jsc.fz-juelich.de/event/308/
-- https://www.youtube.com/playlist?list=PLxVedhmuwLq2Ie88ODuZufCGorawPO1AP
+- Documentation
+    - https://www.mpi-forum.org/
+    - https://www.mpich.org/static/docs/latest/
+    - https://wgropp.cs.illinois.edu/usingmpiweb/
+    - https://rookiehpc.org/
+    - https://mpi4py.readthedocs.io/
+- Courses
+    - https://github.com/EPCCed/archer2-MPI-2020-05-14/
+    - https://indico3-jsc.fz-juelich.de/event/308/
+    - https://www.youtube.com/playlist?list=PLxVedhmuwLq2Ie88ODuZufCGorawPO1AP
