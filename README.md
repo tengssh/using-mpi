@@ -6,6 +6,7 @@ Message-Passing Interface (MPI)
 2. Point-to-Point Communication: Synchronous Send/Receive ([C](./C/02-p2p_sync.c), [Fortran](./Fortran/02-p2p_sync.f90), [Python](./Python/02-p2p_sync.py))
 3. Point-to-Point Communication: Asynchronous Send ([C](./C/03-p2p_async.c), [Fortran](./Fortran/03-p2p_async.f90), [Python](./Python/03-p2p_async.py))
 4. Point-to-Point Communication: Standard Send/Probe/Recv ([C](./C/04-p2p_std.c), [Fortran](./Fortran/04-p2p_std.f90), [Python](./Python/04-p2p_std.py))
+5. Non-blocking Communication: Ring ([C](./C/05-nonblock_ring.c), [Fortran](./Fortran/05-nonblock_ring.f90), [Python](./Python/05-nonblock_ring.py))
 
 ## References
 - Documentation
