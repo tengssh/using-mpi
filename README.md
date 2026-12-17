@@ -1,5 +1,6 @@
 # Using MPI
-Message-Passing Interface (MPI)
+The Message-Passing Interface (MPI) standard defines the specification (including C and Fortran bindings) for implementations (such as [Open MPI](https://www.open-mpi.org/) and [MPICH](https://www.mpich.org/)). 
+Those MPI libraries provide APIs for message passing between processes in running parallel programs, which is essential in the context of high-performance computing.
 
 ## Basic
 1. Hello World ([C](./C/01-hello_world.c), [Fortran](./Fortran/01-hello_world.f90), [Python](./Python/01-hello_world.py))
