@@ -45,7 +45,7 @@ int main(int argc, char **argv){
     MPI_Gather(&sendbuf, 1, MPI_INT, gather_buf, 1, MPI_INT, root, comm);
     if (rank == root) {
         printf("Rank %d (after Gather): ", rank);
-        for (int i = 0; i < size; ++i){
+        for (int i = 0; i < count; ++i){
             printf("%d ", gather_buf[i]);
         }
         printf("\n");

@@ -7,8 +7,8 @@ Message-Passing Interface (MPI)
 3. Point-to-Point Communication: Asynchronous Send ([C](./C/03-p2p_async.c), [Fortran](./Fortran/03-p2p_async.f90), [Python](./Python/03-p2p_async.py))
 4. Point-to-Point Communication: Standard Send/Probe/Recv ([C](./C/04-p2p_std.c), [Fortran](./Fortran/04-p2p_std.f90), [Python](./Python/04-p2p_std.py))
 5. Non-blocking Communication: Ring ([C](./C/05-nonblock_ring.c), [Fortran](./Fortran/05-nonblock_ring.f90), [Python](./Python/05-nonblock_ring.py))
-6. Collective Communication: Broadcast/Scatter/Gather/Scan ([C](./C/06-collective_bsg_scan.c))
-7. Collective Communication: Reduce ([C](./C/07-collective_reduce.c))
+6. Collective Communication: Broadcast/Scatter/Gather/Scan ([C](./C/06-collective_bsg_scan.c), [Fortran](./Fortran/06-collective_bsg_scan.f90), [Python](./Python/06-collective_bsg_scan.py))
+7. Collective Communication: Reduce ([C](./C/07-collective_reduce.c), [Fortran](./Fortran/07-collective_reduce.f90), [Python](./Python/07-collective_reduce.py))
 
 ## References
 - Documentation
