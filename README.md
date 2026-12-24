@@ -11,6 +11,9 @@ Those MPI libraries provide APIs for message passing between processes in runnin
 6. Collective Communication: Broadcast/Scatter/Gather/Scan ([C](./C/06-collective_bsg_scan.c), [Fortran](./Fortran/06-collective_bsg_scan.f90), [Python](./Python/06-collective_bsg_scan.py))
 7. Collective Communication: Reduce ([C](./C/07-collective_reduce.c), [Fortran](./Fortran/07-collective_reduce.f90), [Python](./Python/07-collective_reduce.py))
 
+## Advanced
+8. MPI & Threads ([C](./C/08-threads_omp.c))
+
 ## References
 - Documentation
     - https://www.mpi-forum.org/
@@ -22,3 +25,4 @@ Those MPI libraries provide APIs for message passing between processes in runnin
     - https://github.com/EPCCed/archer2-MPI-2020-05-14/
     - https://indico3-jsc.fz-juelich.de/event/308/
     - https://www.youtube.com/playlist?list=PLxVedhmuwLq2Ie88ODuZufCGorawPO1AP
+    - https://indico3-jsc.fz-juelich.de/event/337/
