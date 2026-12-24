@@ -21,7 +21,7 @@ int main(int argc, char **argv)
         printf("MPI Threead support level: %d\n", provided);
     }
     #pragma omp parallel
-        {
+    {
         int send_buf, recv_buf;
         int tid = omp_get_thread_num();
         send_buf = rank * 100 + tid;
