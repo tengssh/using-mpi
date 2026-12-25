@@ -1,6 +1,6 @@
 # Using MPI
-The Message-Passing Interface (MPI) standard defines the specification (including C and Fortran bindings) for implementations (such as [Open MPI](https://www.open-mpi.org/) and [MPICH](https://www.mpich.org/)). 
-Those MPI libraries provide APIs for message passing between processes in running parallel programs, which is essential in the context of high-performance computing.
+
+Message-Passing Interface (MPI) libraries (such as [Open MPI](https://www.open-mpi.org/) and [MPICH](https://www.mpich.org/)) provide APIs for message passing between distributed-memory processes and are widely used for parallel and high-performance computing.
 
 ## Basic
 1. Hello World ([C](./C/01-hello_world.c), [Fortran](./Fortran/01-hello_world.f90), [Python](./Python/01-hello_world.py))
@@ -21,8 +21,9 @@ Those MPI libraries provide APIs for message passing between processes in runnin
     - https://wgropp.cs.illinois.edu/usingmpiweb/
     - https://rookiehpc.org/
     - https://mpi4py.readthedocs.io/
-- Courses
+- Courses & Tutorials
     - https://github.com/EPCCed/archer2-MPI-2020-05-14/
     - https://indico3-jsc.fz-juelich.de/event/308/
     - https://www.youtube.com/playlist?list=PLxVedhmuwLq2Ie88ODuZufCGorawPO1AP
     - https://indico3-jsc.fz-juelich.de/event/337/
+    - [Python Threading] https://realpython.com/intro-to-python-threading/
