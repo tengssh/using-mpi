@@ -27,3 +27,7 @@ Message-Passing Interface (MPI) libraries (such as [Open MPI](https://www.open-m
     - https://www.youtube.com/playlist?list=PLxVedhmuwLq2Ie88ODuZufCGorawPO1AP
     - https://indico3-jsc.fz-juelich.de/event/337/
     - [Python Threading] https://realpython.com/intro-to-python-threading/
+
+## License
+
+All the code in this repository is released under the [MIT License](./LICENSE).
