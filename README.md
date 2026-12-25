@@ -12,7 +12,7 @@ Those MPI libraries provide APIs for message passing between processes in runnin
 7. Collective Communication: Reduce ([C](./C/07-collective_reduce.c), [Fortran](./Fortran/07-collective_reduce.f90), [Python](./Python/07-collective_reduce.py))
 
 ## Advanced
-8. MPI & Threads ([C](./C/08-threads_omp.c))
+8. MPI & Threads ([C](./C/08-threads_omp.c), [Fortran](./Fortran/08-threads_omp.f90), [Python](./Python/08-threads_omp.py))
 
 ## References
 - Documentation
