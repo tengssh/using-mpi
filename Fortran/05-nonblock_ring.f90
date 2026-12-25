@@ -30,10 +30,10 @@ program nonblock
     ! Waiting for non-blocking operations to complete
     !call MPI_Waitall(2, requests, MPI_STATUSES_IGNORE, ierr)
 
-    call MPI_Wait(requests(1), MPI_STATUSES_IGNORE, ierr)
+    call MPI_Wait(requests(1), MPI_STATUS_IGNORE, ierr)
     write(*,*) "Rank ", rank, ": Completed receive of ", recv_buf, " from rank ", rank_dn
 
-    call MPI_Wait(requests(2), MPI_STATUSES_IGNORE, ierr)
+    call MPI_Wait(requests(2), MPI_STATUS_IGNORE, ierr)
     write(*,*) "Rank ", rank, ": Completed send of ", send_buf, " to rank ", rank_up
 
     call MPI_Finalize(ierr)
