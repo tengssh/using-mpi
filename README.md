@@ -13,6 +13,7 @@ Message-Passing Interface (MPI) libraries (such as [Open MPI](https://www.open-m
 
 ## Advanced
 8. MPI & Threads ([C](./C/08-threads_omp.c), [Fortran](./Fortran/08-threads_omp.f90), [Python](./Python/08-threads_omp.py))
+9. Persistent Communication: Point-to-Point ([C](./C/09-persistent_p2p.c), [Fortran](./Fortran/09-persistent_p2p.f90), [Python](./Python/09-persistent_p2p.py))
 
 ## References
 - Documentation
